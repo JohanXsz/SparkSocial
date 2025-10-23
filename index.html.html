@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Social Links | Connect With Me</title>
+    <meta name="description" content="Connect with me across all social media platforms. Find my profiles, content, and latest updates.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3B82F6",
+                        secondary: "#1E40AF",
+                        accent: "#F59E0B"
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
+    <header class="bg-white/80 backdrop-blur-sm shadow-sm sticky top-0 z-10">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gradient-to-r from-primary to-secondary rounded-full flex items-center justify-center">
+                        <span class="text-white font-bold text-lg">SP</span>
+                    </div>
+                    <h1 class="text-xl font-bold text-gray-800">My Social Links</h1>
+                </div>
+                <button id="themeToggle" class="p-2 rounded-full bg-gray-100 hover:bg-gray-200 transition-colors" aria-label="Toggle theme" title="Toggle theme">
+                    <i class="fas fa-moon text-gray-600" aria-hidden="true"></i>
+                    <span class="sr-only">Toggle theme</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <!-- Profile Section -->
+        <section class="text-center mb-12">
+            <div class="w-32 h-32 mx-auto mb-6 rounded-full border-4 border-white shadow-lg overflow-hidden">
+                <img src="https://scontent.fcmn5-2.fna.fbcdn.net/v/t39.30808-6/558863277_791372946989302_677665169290058962_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=QdfTimNeRuAQ7kNvwGrM-F6&_nc_oc=AdlcvprCi7zbIS8spMigTsjT3E0D-UOod8pVOE7xMCTGJxpDL2vQtouh24hZ-Hbf8Mg&_nc_zt=23&_nc_ht=scontent.fcmn5-2.fna&_nc_gid=GFJ6DdgOSBcyCoO-U1bgPA&oh=00_AffmYHepT19hMNrwm50cbkUsrx_QYHFwSfBzOGqdVVfI5Q&oe=69007201"
+                    alt="Profile picture" class="w-full h-full object-cover" loading="lazy" />
+            </div>
+            <h1 class="text-4xl font-bold text-gray-800 mb-2">SparkZx</h1>
+            <p class="text-lg text-gray-600 mb-6 max-w-2xl mx-auto">
+                Digital Creator & Content Strategist. Sharing insights about technology, design, and personal growth.
+            </p>
+            <div class="flex justify-center space-x-4 mb-8">
+                <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-medium">Gamer</span>
+                <span class="bg-accent/10 text-accent px-3 py-1 rounded-full text-sm font-medium">Streamer</span>
+                <span class="bg-green-500/10 text-green-600 px-3 py-1 rounded-full text-sm font-medium">JustForFun</span>
+            </div>
+        </section>
+
+        <!-- Social Links Grid -->
+        <section class="max-w-2xl mx-auto">
+            <div class="grid gap-4">
+                <!-- Facebook -->
+                <a href="#" class="social-link bg-blue-600 hover:bg-blue-700 border-blue-700">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-facebook-f text-white text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-white">Facebook</h3>
+                                <p class="text-blue-100 text-sm">Connect and follow updates</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-external-link-alt text-white/70"></i>
+                    </div>
+                </a>
+
+                <!-- Instagram -->
+                <a href="#" class="social-link bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-600 hover:to-purple-700 border-pink-600">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-instagram text-white text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-white">Instagram</h3>
+                                <p class="text-pink-100 text-sm">Daily stories and photos</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-external-link-alt text-white/70"></i>
+                    </div>
+                </a>
+
+                <!-- YouTube -->
+                <a href="#" class="social-link bg-red-600 hover:bg-red-700 border-red-700">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-youtube text-white text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-white">YouTube</h3>
+                                <p class="text-red-100 text-sm">Video content and tutorials</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-external-link-alt text-white/70"></i>
+                    </div>
+                </a>
+
+                <!-- TikTok -->
+                <a href="#" class="social-link bg-gray-900 hover:bg-black border-black">
+                    <div class="flex items-center justify-between w-full">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-10 h-10 bg-white/20 rounded-lg flex items-center justify-center">
+                                <i class="fab fa-tiktok text-white text-lg"></i>
+                            </div>
+                            <div class="text-left">
+                                <h3 class="font-semibold text-white">TikTok</h3>
+                                <p class="text-gray-300 text-sm">Short form videos</p>
+                            </div>
+                        </div>
+                        <i class="fas fa-external-link-alt text-white/70"></i>
+                    </div>
+                </a>
+
+
+                <!-- Stats Section -->
+                <section class="max-w-2xl mx-auto mt-12">
+                    <div class="bg-white rounded-2xl shadow-lg p-6">
+                        <h2 class="text-xl font-bold text-gray-800 mb-6 text-center">Social Stats</h2>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-primary">12.5K</div>
+                                <div class="text-sm text-gray-600">Followers</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-accent">856</div>
+                                <div class="text-sm text-gray-600">Posts</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-green-500">34.2K</div>
+                                <div class="text-sm text-gray-600">Likes</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-purple-500">1.2M</div>
+                                <div class="text-sm text-gray-600">Views</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+    </main>
+
+    <footer class="bg-white/80 backdrop-blur-sm mt-12 border-t border-gray-200">
+        <div class="container mx-auto px-4 py-8">
+            <div class="text-center">
+                <p class="text-gray-600 mb-4">"Connect with me across platforms"</p>
+                <div class="flex justify-center space-x-6 mb-4">
+                    <a href="#" class="text-gray-400 hover:text-primary transition-colors">
+                        <i class="fab fa-instagram text-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-600 transition-colors">
+                        <i class="fab fa-twitter text-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-blue-800 transition-colors">
+                        <i class="fab fa-linkedin text-lg"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-red-600 transition-colors">
+                        <i class="fab fa-youtube text-lg"></i>
+                    </a>
+                </div>
+                <p class="text-sm text-gray-500">&copy; 2020 SparkZx. All social links in one place.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Social links data
+        const socialLinks = [{
+            "id": 1,
+            "platform": "Facebook",
+            "url": "https://www.facebook.com/profile.php?id=100083498109187",
+            "icon": "facebook-f",
+            "color": "bg-blue-600",
+            "hoverColor": "hover:bg-blue-700",
+            "borderColor": "border-blue-700",
+            "description": "Connect and follow updates"
+        }, {
+            "id": 2,
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/spark.9x/",
+            "icon": "instagram",
+            "color": "bg-gradient-to-r from-pink-500 to-purple-600",
+            "hoverColor": "hover:from-pink-600 hover:to-purple-700",
+            "borderColor": "border-pink-600",
+            "description": "Daily stories and photos"
+        }, {
+            "id": 3,
+            "platform": "Twitter",
+            "url": "#",
+            "icon": "twitter",
+            "color": "bg-black",
+            "hoverColor": "hover:bg-gray-900",
+            "borderColor": "border-gray-800",
+            "description": "Thoughts and quick updates"
+        }, {
+            "id": 4,
+            "platform": "LinkedIn",
+            "url": "#",
+            "icon": "linkedin-in",
+            "color": "bg-blue-800",
+            "hoverColor": "hover:bg-blue-900",
+            "borderColor": "border-blue-900",
+            "description": "Professional network"
+        }, {
+            "id": 5,
+            "platform": "YouTube",
+            "url": "https://www.youtube.com/@big3ssila",
+            "icon": "youtube",
+            "color": "bg-red-600",
+            "hoverColor": "hover:bg-red-700",
+            "borderColor": "border-red-700",
+            "description": "Video content and tutorials"
+        }, {
+            "id": 6,
+            "platform": "TikTok",
+            "url": "#",
+            "icon": "tiktok",
+            "color": "bg-gray-900",
+            "hoverColor": "hover:bg-black",
+            "borderColor": "border-black",
+            "description": "Short form videos"
+        }, {
+            "id": 7,
+            "platform": "GitHub",
+            "url": "#",
+            "icon": "github",
+            "color": "bg-gray-800",
+            "hoverColor": "hover:bg-gray-900",
+            "borderColor": "border-gray-900",
+            "description": "Open source projects"
+        }, {
+            "id": 8,
+            "platform": "Website",
+            "url": "#",
+            "icon": "globe",
+            "color": "bg-gradient-to-r from-primary to-secondary",
+            "hoverColor": "hover:from-blue-700 hover:to-indigo-800",
+            "borderColor": "border-blue-700",
+            "description": "Portfolio and blog"
+        }];
+
+        // Theme toggle functionality
+        const themeToggle = document.getElementById('themeToggle');
+        const themeIcon = themeToggle.querySelector('i');
+
+        themeToggle.addEventListener('click', function() {
+            document.body.classList.toggle('dark');
+
+            if (document.body.classList.contains('dark')) {
+                document.body.className = 'min-h-screen bg-gradient-to-br from-gray-900 to-gray-800 dark';
+                themeIcon.className = 'fas fa-sun text-yellow-400';
+            } else {
+                document.body.className = 'min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100';
+                themeIcon.className = 'fas fa-moon text-gray-600';
+            }
+        });
+
+        // Add click handlers for all social links to prevent default behavior
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    // In a real implementation, this would navigate to the actual social media URL
+                    alert('This would navigate to: ' + this.querySelector('h3').textContent);
+                });
+            });
+        });
+    </script>
+
+    <style>
+        .social-link {
+            display: block;
+            padding: 1rem 1.5rem;
+            border-radius: 1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: 2px solid;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        
+        .social-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        
+        .dark .social-link {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+        }
+        
+        .dark .social-link:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+        }
+    </style>
+</body>
+
+</html>
